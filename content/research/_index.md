@@ -28,7 +28,7 @@ sections:
         <div class="research-image">
         <figure>
         <img src="Eoplataxweb.png" alt="Eoplatax range map">
-        <figcaption class="image-credit">Image from Saad et al. (2026, in review). The map shows the geographic distributions of †Eoplatax, putative ephippids represented by skeletal fossils, and extant Platax. Illustration of †Eoplatax by J. Schick.</figcaption>
+        <figcaption class="image-credit">Image from Saad et al. (2026). The map shows the geographic distributions of †Eoplatax, putative ephippids represented by skeletal fossils, and extant Platax. Illustration of †Eoplatax by J. Schick.</figcaption>
         </figure>
         </div>
         </div>
