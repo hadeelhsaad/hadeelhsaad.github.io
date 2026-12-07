@@ -58,7 +58,7 @@ sections:
 
         ## Publications
 
-        <div class="cv-entry"><strong>2026</strong> Saad H</strong>, Friedman M. "First record of the batfish †<em>Eoplatax</em> (Acanthomorpha: ?Ephippidae) from the Eocene (Lutetian) of Pakistan, with comments on the ephippid fossil record and the distribution of Paleogene marine fishes".<em>Journal of Vertebrate Paleontology</em> DOI: <a href="https://doi.org/10.1126/sciadv.aec8978">10.1126/sciadv.aec8978">: 10.1080/02724634.2026.2744129</a>.</div>
+        <div class="cv-entry"><strong>2026</strong> <strong>Saad H</strong>, Friedman M. "First record of the batfish †<em>Eoplatax</em> (Acanthomorpha: ?Ephippidae) from the Eocene (Lutetian) of Pakistan, with comments on the ephippid fossil record and the distribution of Paleogene marine fishes".<em>Journal of Vertebrate Paleontology</em> DOI: <a href="https://doi.org/10.1126/sciadv.aec8978">10.1126/sciadv.aec8978">: 10.1080/02724634.2026.2744129</a>.</div>
 
         <div class="cv-entry"><strong>2026</strong><br>El-Sayed S, Friedman M, Salem B, Gohar A, Al-Ashqar S, Amin M, El-Saka H, <strong>Saad H</strong>, Speijer R, Sallam H. "Rise of modern marine fishes captured in an early Paleocene Lagerstätte". <em>Science Advances</em> 12, eaec8978. DOI: <a href="https://doi.org/10.1126/sciadv.aec8978">10.1126/sciadv.aec8978</a>.</div>
 
